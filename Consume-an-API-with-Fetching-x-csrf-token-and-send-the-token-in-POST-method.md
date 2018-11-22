@@ -98,8 +98,8 @@ public class LngTriggers
 
             try
             {
-                HttpWebResponse imgresponse = (HttpWebResponse)SendTrigger.GetResponse();
-                Console.Write(imgresponse.Headers);
+                HttpWebResponse response = (HttpWebResponse)SendTrigger.GetResponse();
+                Console.Write(response.Headers);
                 Console.ReadKey();
             }
             catch (Exception ex)
