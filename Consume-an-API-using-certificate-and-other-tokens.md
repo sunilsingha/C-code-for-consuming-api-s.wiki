@@ -1,4 +1,4 @@
-This is a sample code was created to update Connected Worker safety solution. It requires Devices/Worker/Certificate and keys.
+This code was created to update Connected Worker safety solution, its an IOT based project. It requires Devices/Worker/Certificate and keys.
 
 ```c#
 
